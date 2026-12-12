@@ -270,7 +270,7 @@ Try to make sentences using at least five different objects.
 
 Choose the correct answer.
 
-**1. How do you say "Idu meri kitaab hai" in English?**
+**1. How do you say "Ye meri kitaab hai" in English?**
 
 a) This is my book.  
 b) This is your book.  
